@@ -80,7 +80,7 @@ applySquircle(el, { radius: ${radius} });`,
               <span className="hidden sm:inline">Docs</span>
             </a>
             <a
-              href="https://github.com/tarunn/smooth-squircle"
+              href="https://github.com/taruunn/smooth-squircle"
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm font-medium transition-colors flex items-center gap-1 text-slate-300 hover:text-indigo-400"
@@ -127,7 +127,7 @@ applySquircle(el, { radius: ${radius} });`,
             </Squircle>
             <Squircle
               as="a"
-              href="https://github.com/tarunn/smooth-squircle"
+              href="https://github.com/taruunn/smooth-squircle"
               target="_blank"
               rel="noopener noreferrer"
               radius={40}
@@ -554,7 +554,7 @@ const cleanup = applySquircle(el, {
           {/* Form Elements */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
             <div className="space-y-2">
-              <label className="text-sm font-medium text-slate-300">
+              <label className="text-sm mb-2 block font-medium text-slate-300">
                 Input
               </label>
               <Squircle
@@ -572,7 +572,7 @@ const cleanup = applySquircle(el, {
             </div>
 
             <div className="space-y-2">
-              <label className="text-sm font-medium text-slate-300">
+              <label className="text-sm mb-2 block font-medium text-slate-300">
                 Select
               </label>
               <Squircle
@@ -589,8 +589,8 @@ const cleanup = applySquircle(el, {
               </Squircle>
             </div>
 
-            <div className="space-y-2 sm:col-span-2 lg:col-span-1">
-              <label className="text-sm font-medium text-slate-300">
+            <div className="space-y-4 sm:col-span-2 lg:col-span-1">
+              <label className="text-sm mb-2 block font-medium text-slate-300">
                 Textarea
               </label>
               <Squircle
@@ -602,7 +602,7 @@ const cleanup = applySquircle(el, {
                 <textarea
                   placeholder="Enter your message..."
                   rows={3}
-                  className="w-full bg-transparent border-none px-4 py-3 outline-none resize-none text-inherit text-sm sm:text-base"
+                  className="w-full mt-2 bg-transparent border-none px-4 py-3 outline-none resize-none text-inherit text-sm sm:text-base"
                 />
               </Squircle>
             </div>
